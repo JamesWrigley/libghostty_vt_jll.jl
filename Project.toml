@@ -1,0 +1,14 @@
+version = "1.1.0+0"
+name = "libghostty_vt_jll"
+uuid = "4ca93f84-bb8a-5964-bd82-06337ce2c28e"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+JLLWrappers = "692b3bcd-3c85-4b1f-b108-f13ce0eb3210"
+Artifacts = "56f22d72-fd6d-98f1-02f0-08ddc0907c33"
+
+[compat]
+Libdl = "< 0.0.1, 1"
+julia = "1.6"
+JLLWrappers = "1.7.0"
+Artifacts = "< 0.0.1, 1"

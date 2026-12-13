@@ -1,0 +1,9 @@
+[[libghostty_vt]]
+arch = "x86_64"
+git-tree-sha1 = "ab8417f70d82bab76ad1dd04b5c1c22b8b702f23"
+libc = "glibc"
+os = "linux"
+
+    [[libghostty_vt.download]]
+    sha256 = "c91b9e1f82dc843793e946eb188f6adff53ff3a0ff3ada32f3c9b06dbca4531c"
+    url = "https://github.com/JamesWrigley/libghostty_vt_jll.jl/releases/download/libghostty_vt-v1.1.0+0/libghostty_vt.v1.1.0.x86_64-linux-gnu.tar.gz"
